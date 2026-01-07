@@ -1,0 +1,76 @@
+{
+  "hotel_name": "Dip n Doze",
+  "city": "Ahangama",
+  "photos": [
+    {
+      "filename": "photo-01.jpg",
+      "path": "/images/hotel/photo-01.jpg",
+      "index": 0,
+      "size_kb": 306
+    },
+    {
+      "filename": "photo-02.jpg",
+      "path": "/images/hotel/photo-02.jpg",
+      "index": 1,
+      "size_kb": 70
+    },
+    {
+      "filename": "photo-03.jpg",
+      "path": "/images/hotel/photo-03.jpg",
+      "index": 2,
+      "size_kb": 1101
+    },
+    {
+      "filename": "photo-04.jpg",
+      "path": "/images/hotel/photo-04.jpg",
+      "index": 3,
+      "size_kb": 300
+    },
+    {
+      "filename": "photo-05.jpg",
+      "path": "/images/hotel/photo-05.jpg",
+      "index": 4,
+      "size_kb": 574
+    },
+    {
+      "filename": "photo-06.jpg",
+      "path": "/images/hotel/photo-06.jpg",
+      "index": 5,
+      "size_kb": 205
+    },
+    {
+      "filename": "photo-07.jpg",
+      "path": "/images/hotel/photo-07.jpg",
+      "index": 6,
+      "size_kb": 138
+    },
+    {
+      "filename": "photo-08.jpg",
+      "path": "/images/hotel/photo-08.jpg",
+      "index": 7,
+      "size_kb": 991
+    },
+    {
+      "filename": "photo-09.jpg",
+      "path": "/images/hotel/photo-09.jpg",
+      "index": 8,
+      "size_kb": 243
+    },
+    {
+      "filename": "photo-10.jpg",
+      "path": "/images/hotel/photo-10.jpg",
+      "index": 9,
+      "size_kb": 418
+    }
+  ],
+  "place_info": {
+    "name": "Dip n Doze",
+    "address": "58 Matara Rd, Ahangama 80650, Sri Lanka",
+    "rating": 4.7,
+    "reviews_count": 19,
+    "phone": "077 043 2954",
+    "website": "https://www.booking.com/hotel/lk/dip-n-doze.en-gb.html?aid=1263239&label=PShare-Pulse-SRohsQ%401670942023&sid=9c8492c97d844bc15b7981c866d4bf0f&dist=0&keep_landing=1&sb_price_type=total&type=total&",
+    "place_id": "ChIJFZ-1NA0T4ToREOJ6WKe9a3U"
+  },
+  "error": null
+}
